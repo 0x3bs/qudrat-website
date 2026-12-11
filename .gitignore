@@ -1,0 +1,25 @@
+# Generated database (created automatically on first run)
+qudrat.db
+qudrat.db-wal
+qudrat.db-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Backups and exported dumps
+*.bak
+*.bak_*
+qudrat.sql
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
